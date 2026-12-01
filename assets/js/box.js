@@ -17,9 +17,9 @@
     { id: 'negro', name: 'Negro', hex: '#1f1e1f', sw: '#1f1e1f' }
   ];
   var RIBBONS = [
-    { id: 'champana', name: 'Champaña', hex: null, sw: '#dccbb8' },
+    { id: 'champana', name: 'Champaña', hex: null, sw: '#d3bd9f' },
     { id: 'dorada', name: 'Dorada', hex: '#d6a12c', sw: '#d6a12c' },
-    { id: 'marfil', name: 'Marfil', hex: '#f1ebdf', sw: '#ddd0ba' },
+    { id: 'marfil', name: 'Marfil', hex: '#f1ebdf', sw: '#e5ddcc' },
     { id: 'azulrey', name: 'Azul rey', hex: '#1f4fc2', sw: '#1f4fc2' },
     { id: 'turquesa', name: 'Turquesa', hex: '#17a7c9', sw: '#17a7c9' },
     { id: 'roja', name: 'Roja', hex: '#c8151c', sw: '#c8151c' },
