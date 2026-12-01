@@ -109,7 +109,7 @@
     box.setAttribute('aria-label', 'El kit');
     box.innerHTML = KITS.map(function (k, i) {
       return '<label class="kit"><input type="radio" name="kit" value="' + k.id + '"' + (i === 0 ? ' checked' : '') + '>' +
-        '<img src="assets/img/kit-' + k.id + '.webp" alt="" width="52" height="52" loading="lazy"><span>' + esc(k.name) + '</span></label>';
+        '<img src="assets/img/kit-' + k.id + '.webp" alt="" width="320" height="240" loading="lazy"><span>' + esc(k.name) + '</span></label>';
     }).join('');
     box.addEventListener('change', function (e) { if (e.target.name === 'kit') setKit(e.target.value); });
     setKit('botanicos');
@@ -259,10 +259,11 @@
 
   /* ---------------------------------------------------------------- reveals + video */
   function initReveals() {
-    $$('.h2, .statement, .lead, .como-head p, .corp-head p, .steps li, .corp-pics img, .conf-stage, .fichas-text, .card').forEach(function (e, i) {
+    $$('.h2, .arma-lead, .elige li, .lead, .como-head p, .corp-head p, .steps li, .corp-pics img, .conf-stage, .fichas-text, .card').forEach(function (e, i) {
       if (!e.classList.contains('rv')) e.classList.add('rv');
     });
     $$('.steps li').forEach(function (e, i) { e.style.setProperty('--dl', i * 90 + 'ms'); });
+    $$('.elige li').forEach(function (e, i) { e.style.setProperty('--dl', i * 80 + 'ms'); });
     $$('.corp-pics img').forEach(function (e, i) { e.style.setProperty('--dl', i * 80 + 'ms'); });
     $$('.card').forEach(function (e, i) { e.style.setProperty('--dl', i * 60 + 'ms'); });
     if (reduce || !('IntersectionObserver' in window)) { $$('.rv').forEach(function (e) { e.classList.add('in'); }); return; }
